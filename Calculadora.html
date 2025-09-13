@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora Fofa</title>
+  <link rel="stylesheet" href="Calculad.css">
+</head>
+<body>
+  <div class="calculator">
+    <input type="text" class="display" disabled>
+    <div class="row">
+      <button class="button pink" onclick="clearDisplay()">C</button>
+      <button class="button gray" onclick="addOperator('/', event)">÷</button>
+    </div>
+    <div class="row">
+      <button class="button" onclick="addOperator('7', event)">7</button>
+      <button class="button" onclick="addOperator('8', event)">8</button>
+      <button class="button" onclick="addOperator('9' , event)">9</button>
+      <button class="button gray" onclick="addOperator('*', event)">×</button>
+    </div>
+    <div class="row">
+      <button class="button" onclick="addOperator('4', event)">4</button>
+      <button class="button" onclick="addOperator('5', event)">5</button>
+      <button class="button" onclick="addOperator('6', event)">6</button>
+      <button class="button gray" onclick="addOperator('-', event)">−</button>
+    </div>
+    <div class="row">
+      <button class="button" onclick="addOperator('1', event)">1</button>
+      <button class="button" onclick="addOperator('2', event)">2</button>
+      <button class="button" onclick="addOperator('3', event)">3</button>
+      <button class="button gray" onclick="addOperator('+', event)">+</button>
+    </div>
+    <div class="row">
+      <button class="button" onclick="addOperator('0', event)">0</button>
+      <button class="button" onclick="addOperator('.', event)">.</button>
+      <button class="button pink" onclick="calculateResult()">=</button>
+    </div>
+  </div>
+
+
+  <div id="glitter-container"></div>
+
+  <script src="calculadora.js"></script>
+  <script src="test-calculadora.js"></script>
+</body>
+</html>
